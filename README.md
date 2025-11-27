@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 买菜小助手 (Market Buying Guide)
 
-## Getting Started
+这是一个基于 Next.js 开发的移动端优先的买菜助手应用。它旨在帮助用户在超市或菜市场挑选最新鲜、最优质的食材。
 
-First, run the development server:
+## 功能特点
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **挑选指南**：提供蔬菜、水果、肉类、海鲜等多种食材的详细挑选建议。
+- **图文对照**：通过“推荐购买”和“建议避免”的图片对比，直观展示如何挑选。
+- **分类筛选**：支持按类别快速筛选食材。
+- **实时搜索**：支持关键词搜索，快速找到目标食材。
+- **响应式设计**：完美适配移动端和桌面端，提供流畅的用户体验。
+- **现代化 UI**：采用清新的设计风格，支持深色模式。
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 技术栈
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **框架**: [Next.js 15](https://nextjs.org/) (App Router)
+- **样式**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **图标**: [Lucide React](https://lucide.dev/)
+- **语言**: TypeScript
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 本地运行
 
-## Learn More
+1. 克隆项目：
+   ```bash
+   git clone https://github.com/your-username/market-buying-guide.git
+   cd market-buying-guide
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. 安装依赖：
+   ```bash
+   npm install
+   # 或者
+   pnpm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. 启动开发服务器：
+   ```bash
+   npm run dev
+   # 或者
+   pnpm dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. 打开浏览器访问 [http://localhost:3000](http://localhost:3000)。
 
-## Deploy on Vercel
+## 部署
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+本项目可以直接部署到 [Vercel](https://vercel.com/)。
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-username%2Fmarket-buying-guide)
+
+## 数据来源
+
+所有挑选建议和图片数据均存储在 `app/data.json` 中，方便维护和更新。
+
+## 贡献
+
+欢迎提交 Issue 或 Pull Request 来改进这个项目！
+
+## 许可证
+
+MIT

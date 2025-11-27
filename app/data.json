@@ -1,0 +1,273 @@
+{
+  "buying_guide_data": [
+    {
+      "category_name": "蔬菜类",
+      "category_id": "vegetables",
+      "items": [
+        {
+          "name": "土豆",
+          "slogan": "买糙，不买滑",
+          "explanation": "表皮粗糙的土豆通常淀粉含量高，口感粉糯，适合炖煮；表皮光滑的通常水分大、口感脆，也就是常说的‘水土豆’。",
+          "img_correct": "/assets/images/veg/potato_rough.jpg",
+          "img_incorrect": "/assets/images/veg/potato_smooth.jpeg"
+        },
+        {
+          "name": "黄瓜",
+          "slogan": "买弯，不买直",
+          "explanation": "自然生长的黄瓜受光照影响会有轻微弯曲；笔直且顶花带刺经久不谢的黄瓜，可能使用了生长激素。",
+          "img_correct": "/assets/images/veg/cucumber_curved.jpg",
+          "img_incorrect": "/assets/images/veg/cucumber_straight.jpg"
+        },
+        {
+          "name": "花菜",
+          "slogan": "买黄，不买白",
+          "explanation": "颜色偏黄或者乳黄色的花菜，通常日照充足，口感更软糯；发白的花菜口感较硬，且可能经过药水保鲜处理。",
+          "img_correct": "/assets/images/veg/cauliflower_yellow.jpg",
+          "img_incorrect": "/assets/images/veg/cauliflower_white.jpg"
+        },
+        {
+          "name": "西兰花",
+          "slogan": "买深，不买浅",
+          "explanation": "颜色翠绿发黑（深色）的西兰花更新鲜，营养保留好；颜色发黄或浅绿的说明已经变老或放置过久。",
+          "img_correct": "/assets/images/veg/broccoli_dark.jpg",
+          "img_incorrect": "/assets/images/veg/broccoli_light.jpg"
+        },
+        {
+          "name": "洋葱",
+          "slogan": "买圆，不买尖",
+          "explanation": "球体越圆的洋葱，肉质越厚，水分越足；形状尖长的洋葱通常肉质较薄。",
+          "img_correct": "/assets/images/veg/onion_round.jpg",
+          "img_incorrect": "/assets/images/veg/onion_pointy.jpg"
+        },
+        {
+          "name": "辣椒",
+          "slogan": "买弯，不买直",
+          "explanation": "针对尖椒/杭椒，弯曲的通常皮薄、辣味足、口感好；笔直甚至像手指一样粗细均匀的，往往皮厚肉硬。",
+          "img_correct": "/assets/images/veg/chili_curved.jpg",
+          "img_incorrect": "/assets/images/veg/chili_straight.jpg"
+        },
+        {
+          "name": "大蒜",
+          "slogan": "买实，不买松",
+          "explanation": "捏起来硬实的大蒜没有发芽，水分足；捏起来发软凹陷的，通常内部已经发芽、空心或霉变。",
+          "img_correct": "/assets/images/veg/garlic_firm.jpg",
+          "img_incorrect": "/assets/images/veg/garlic_soft.jpg"
+        },
+        {
+          "name": "包菜",
+          "slogan": "买松，不买紧",
+          "explanation": "叶片包裹较松的包菜口感脆嫩，适合手撕；包裹得像石头一样紧实的包菜通常是实心老菜，口感发硬。",
+          "img_correct": "/assets/images/veg/cabbage_loose.jpg",
+          "img_incorrect": "/assets/images/veg/cabbage_tight.jpg"
+        },
+        {
+          "name": "西红柿",
+          "slogan": "买六，不买五",
+          "explanation": "看蒂部的叶子，6片叶子的西红柿通常心室多，糖分高，沙瓤口感；5片叶子的通常酸度较高，硬度大。",
+          "img_correct": "/assets/images/veg/tomato_6leaves.jpg",
+          "img_incorrect": "/assets/images/veg/tomato_5leaves.jpg"
+        },
+        {
+          "name": "生姜",
+          "slogan": "买麻，不买光",
+          "explanation": "正常的生姜表皮粗糙暗沉；表皮光滑水嫩如打蜡般的生姜，极大概率被硫磺熏制过。",
+          "img_correct": "/assets/images/veg/ginger_rough.jpg",
+          "img_incorrect": "/assets/images/veg/ginger_smooth.jpg"
+        },
+        {
+          "name": "茄子",
+          "slogan": "买眼大，不买眼小",
+          "explanation": "茄子蒂部白色的‘眼睛’越大，说明还在生长期，肉质嫩；眼睛越小甚至消失，说明茄子老了。",
+          "img_correct": "/assets/images/veg/eggplant_big_eye.jpg",
+          "img_incorrect": "/assets/images/veg/eggplant_small_eye.jpg"
+        },
+        {
+          "name": "山药",
+          "slogan": "买毛，不买光",
+          "explanation": "根须多的山药通常是口感好的铁棍山药；表皮太光滑的可能是脆山药或经过化学处理。",
+          "img_correct": "/assets/images/veg/yam_hairy.jpg",
+          "img_incorrect": "/assets/images/veg/yam_smooth.jpg"
+        },
+        {
+          "name": "韭菜",
+          "slogan": "买窄，不买宽",
+          "explanation": "窄叶韭菜香味浓郁，纤维适中；宽叶韭菜水分大但香味淡，口感偏烂。",
+          "img_correct": "/assets/images/veg/leek_narrow.jpg",
+          "img_incorrect": "/assets/images/veg/leek_wide.jpg"
+        },
+        {
+          "name": "豆芽",
+          "slogan": "买弯，不买直",
+          "explanation": "有根须且形态自然的豆芽是正常的；无根且白净笔直的豆芽多为药水泡发。",
+          "img_correct": "/assets/images/veg/sprout_curved.jpg",
+          "img_incorrect": "/assets/images/veg/sprout_straight.jpg"
+        },
+        {
+          "name": "莲藕",
+          "slogan": "买短，不买长",
+          "explanation": "短粗胖的藕节通常成熟度高，口感粉糯（适合炖汤）；细长的藕节通常较脆（适合凉拌），但若是太长太细则口感不佳。",
+          "img_correct": "/assets/images/veg/lotus_short.jpg",
+          "img_incorrect": "/assets/images/veg/lotus_long.jpg"
+        },
+        {
+          "name": "香菇",
+          "slogan": "买裂，不买整",
+          "explanation": "表面有自然裂纹的‘花菇’是香菇中的上品，肉厚味浓；表面平整光滑的通常是普通香菇。",
+          "img_correct": "/assets/images/veg/mushroom_cracked.jpg",
+          "img_incorrect": "/assets/images/veg/mushroom_smooth.jpg"
+        },
+        {
+          "name": "芹菜",
+          "slogan": "买浅，不买深",
+          "explanation": "叶柄颜色浅绿的芹菜通常比较嫩；颜色墨绿的通常纤维粗，口感老。",
+          "img_correct": "/assets/images/veg/celery_light.jpg",
+          "img_incorrect": "/assets/images/veg/celery_dark.jpg"
+        }
+      ]
+    },
+    {
+      "category_name": "水果类",
+      "category_id": "fruits",
+      "items": [
+        {
+          "name": "西瓜",
+          "slogan": "买弯，不买直",
+          "explanation": "看瓜柄（藤），弯曲且干枯的说明瓜熟蒂落，甜度高；直且绿的通常不够熟。",
+          "img_correct": "/assets/images/fruit/watermelon_curved.jpg",
+          "img_incorrect": "/assets/images/fruit/watermelon_straight.jpg"
+        },
+        {
+          "name": "柚子",
+          "slogan": "买重，不买轻",
+          "explanation": "同样大小的柚子，手感沉的说明水分足；轻的往往皮厚肉干。",
+          "img_correct": "/assets/images/fruit/pomelo_heavy.jpg",
+          "img_incorrect": "/assets/images/fruit/pomelo_light.jpg"
+        },
+        {
+          "name": "橙子",
+          "slogan": "买孔，不买尖",
+          "explanation": "底部有圆圈（肚脐眼）的母橙子皮薄汁多；底部凸起呈尖状的公橙子皮厚肉少。",
+          "img_correct": "/assets/images/fruit/orange_hole.jpg",
+          "img_incorrect": "/assets/images/fruit/orange_pointy.jpg"
+        },
+        {
+          "name": "葡萄",
+          "slogan": "买霜，不买光",
+          "explanation": "表皮白霜（果粉）完整，说明新鲜且未被频繁触摸；表面光亮的可能不新鲜。",
+          "img_correct": "/assets/images/fruit/grape_frost.jpg",
+          "img_incorrect": "/assets/images/fruit/grape_shiny.jpg"
+        },
+        {
+          "name": "榴莲",
+          "slogan": "买鼓，不买尖",
+          "explanation": "形状圆润鼓包多，说明果肉饱满；尖长的通常壳厚肉少。",
+          "img_correct": "/assets/images/fruit/durian_bulged.jpg",
+          "img_incorrect": "/assets/images/fruit/durian_pointy.jpg"
+        },
+        {
+          "name": "山竹",
+          "slogan": "买绿，不买褐",
+          "explanation": "看蒂瓣颜色，鲜绿色的说明新鲜；变成褐色说明放置时间长，果肉可能变质。另外捏壳，软的有肉，硬的已坏。",
+          "img_correct": "/assets/images/fruit/mangosteen_green.jpg",
+          "img_incorrect": "/assets/images/fruit/mangosteen_brown.jpg"
+        },
+        {
+          "name": "苹果",
+          "slogan": "买条，不买片",
+          "explanation": "表皮有一丝丝红条纹的苹果通常更脆甜；整片通红的可能口感发粉。",
+          "img_correct": "/assets/images/fruit/apple_striped.jpg",
+          "img_incorrect": "/assets/images/fruit/apple_sheet_red.jpg"
+        },
+        {
+          "name": "香蕉",
+          "slogan": "买麻，不买光",
+          "explanation": "表皮带少量芝麻点的香蕉熟度最佳，最甜糯；表皮光鲜无点的可能还需要催熟，口感发涩。",
+          "img_correct": "/assets/images/fruit/banana_spotted.jpg",
+          "img_incorrect": "/assets/images/fruit/banana_smooth.jpg"
+        }
+      ]
+    },
+    {
+      "category_name": "肉禽蛋类",
+      "category_id": "meat_poultry",
+      "items": [
+        {
+          "name": "牛肉",
+          "slogan": "买深，不买浅",
+          "explanation": "新鲜牛肉呈现深红色或暗红色，有光泽；颜色浅红甚至发粉的，可能是注水肉或生长周期不足。",
+          "img_correct": "/assets/images/meat/beef_dark.jpg",
+          "img_incorrect": "/assets/images/meat/beef_light.jpg"
+        },
+        {
+          "name": "鸡肉",
+          "slogan": "买粉，不买白",
+          "explanation": "新鲜健康的鸡肉呈现粉红色；惨白色的鸡肉可能被水浸泡过，或者已经不新鲜。",
+          "img_correct": "/assets/images/meat/chicken_pink.jpg",
+          "img_incorrect": "/assets/images/meat/chicken_white.jpg"
+        },
+        {
+          "name": "猪肉",
+          "slogan": "买干，不买湿",
+          "explanation": "表面微干或有油润感的猪肉较好；表面湿漉漉甚至渗水的，大概率是注水肉。",
+          "img_correct": "/assets/images/meat/pork_dry.jpg",
+          "img_incorrect": "/assets/images/meat/pork_wet.jpg"
+        },
+        {
+          "name": "鸡蛋",
+          "slogan": "买糙，不买滑",
+          "explanation": "新鲜鸡蛋表皮有一层粉状物，摸起来粗糙；表面光滑发亮的通常放置时间较久，不再新鲜。",
+          "img_correct": "/assets/images/meat/egg_rough.jpg",
+          "img_incorrect": "/assets/images/meat/egg_smooth.jpg"
+        },
+        {
+          "name": "排骨",
+          "slogan": "买圆，不买扁",
+          "explanation": "肋骨切面呈圆形的通常是前排，肉嫩；扁平的通常是后排，骨头大肉硬。",
+          "img_correct": "/assets/images/meat/ribs_round.jpg",
+          "img_incorrect": "/assets/images/meat/ribs_flat.jpg"
+        }
+      ]
+    },
+    {
+      "category_name": "水产海鲜类",
+      "category_id": "seafood",
+      "items": [
+        {
+          "name": "带鱼",
+          "slogan": "买银，不买黄",
+          "explanation": "银鳞（银脂）完整说明新鲜；如果发黄，说明脂肪氧化，已经变质。",
+          "img_correct": "/assets/images/seafood/beltfish_silver.jpg",
+          "img_incorrect": "/assets/images/seafood/beltfish_yellow.jpg"
+        },
+        {
+          "name": "活虾",
+          "slogan": "买青，不买红",
+          "explanation": "新鲜的活虾（如基围虾）体表青灰；发红说明已经濒死或死亡氧化。",
+          "img_correct": "/assets/images/seafood/shrimp_green.jpg",
+          "img_incorrect": "/assets/images/seafood/shrimp_red.jpg"
+        },
+        {
+          "name": "鱼眼",
+          "slogan": "买凸，不买凹",
+          "explanation": "新鲜鱼眼饱满凸出，角膜透明；不新鲜的鱼眼塌陷浑浊。",
+          "img_correct": "/assets/images/seafood/fisheye_convex.jpg",
+          "img_incorrect": "/assets/images/seafood/fisheye_concave.jpg"
+        },
+        {
+          "name": "生蚝",
+          "slogan": "买闭，不买张",
+          "explanation": "鲜活生蚝壳紧闭；张口且无法自动闭合的通常已经死亡。",
+          "img_correct": "/assets/images/seafood/oyster_closed.jpg",
+          "img_incorrect": "/assets/images/seafood/oyster_open.jpg"
+        },
+        {
+          "name": "蛤蜊",
+          "slogan": "买伸，不买缩",
+          "explanation": "在水中伸出‘舌头’（虹吸管）且触碰迅速回缩的是活的；紧闭不开或伸出不回缩的通常已死。",
+          "img_correct": "/assets/images/seafood/clam_tongue_out.jpg",
+          "img_incorrect": "/assets/images/seafood/clam_closed.jpg"
+        }
+      ]
+    }
+  ]
+}

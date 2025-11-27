@@ -23,11 +23,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="zh-CN">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-neutral-100 dark:bg-neutral-950`}
       >
-        {children}
+        <div className="mx-auto min-h-screen bg-white dark:bg-neutral-950 shadow-2xl overflow-x-hidden">
+          {children}
+        </div>
       </body>
     </html>
   );
