@@ -46,7 +46,7 @@
 
 本项目可以直接部署到 [Vercel](https://vercel.com/)。
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-username%2Fmarket-buying-guide)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fjoltzeal%2Fmarket-buying-guide)
 
 ## 数据来源
 

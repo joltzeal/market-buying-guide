@@ -13,7 +13,7 @@ export function CategoryFilter({
   onSelectCategory,
 }: CategoryFilterProps) {
   return (
-    <div className="flex overflow-x-auto pb-4 gap-2 no-scrollbar px-4 -mx-4">
+    <div className="flex overflow-x-auto gap-2 no-scrollbar pb-4 md:pb-0 px-4 -mx-4 md:px-0 md:mx-0">
       <button
         onClick={() => onSelectCategory("all")}
         className={cn(
